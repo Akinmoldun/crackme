@@ -22,9 +22,9 @@ Each level's walkthrough, source code, and helper scripts are inside that level'
 
 ## My notes
 
-I built this repo to practice basic reverse engineering on small C programs.
+I built this to practice basic reverse engineering on small C programs.
 
-- What took the longest: [Level 5 took the longest: mapping the VM opcodes from the dispatch jump table, writing the disassembler, and inverting the rolling XOR check by hand would have been too slow without a script.]
+Level 5 was the hardest part: working out the VM's opcodes from the jump table, then writing a disassembler so I could read the bytecode and reverse the XOR check.
 
 ## Note
 
