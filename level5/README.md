@@ -38,6 +38,8 @@ the password that prints `Access granted.`.
 
 ## Spoiler
 
-The walkthrough is in [spoilers/solution.md](spoilers/solution.md), and the
-finished disassembler is [spoilers/disasm.py](spoilers/disasm.py). Do not open
-them until you have tried the level yourself.
+The walkthrough is in [spoilers/solution.md](spoilers/solution.md), the source
+code is in [spoilers/crackme5.c](spoilers/crackme5.c) and
+[spoilers/bytecode.h](spoilers/bytecode.h), and the finished disassembler is
+[spoilers/disasm.py](spoilers/disasm.py). Do not open them until you have
+tried the level yourself.

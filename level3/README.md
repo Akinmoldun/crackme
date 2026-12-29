@@ -39,6 +39,7 @@ accepted username.
 
 ## Spoiler
 
-The walkthrough is in [spoilers/solution.md](spoilers/solution.md), and the
-finished keygen is [spoilers/keygen.py](spoilers/keygen.py). Do not open them
-until you have tried the level yourself.
+The walkthrough is in [spoilers/solution.md](spoilers/solution.md), the source
+code is in [spoilers/crackme3.c](spoilers/crackme3.c), and the finished keygen
+is [spoilers/keygen.py](spoilers/keygen.py). Do not open them until you have
+tried the level yourself.

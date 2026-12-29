@@ -4,7 +4,7 @@ LDFLAGS ?= -no-pie
 
 all: crackme1
 
-crackme1: crackme1.c
+crackme1: spoilers/crackme1.c
 	$(CC) $(CFLAGS) -o $@ $< $(LDFLAGS)
 
 # Level 1 stays unstripped on purpose: it is the "read the symbols" level.

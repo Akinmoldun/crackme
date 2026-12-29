@@ -32,5 +32,6 @@ XOR-encoded and decodes it at runtime.
 
 ## Spoiler
 
-The full walkthrough is in [spoilers/solution.md](spoilers/solution.md).
-Do not open it until you have tried the level yourself.
+The full walkthrough is in [spoilers/solution.md](spoilers/solution.md), and
+the source code is in [spoilers/crackme2.c](spoilers/crackme2.c). Do not open
+them until you have tried the level yourself.

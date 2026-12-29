@@ -43,7 +43,8 @@ Enter password: Debugger detected. Access denied.
 
 ## Spoiler
 
-The walkthrough is in [spoilers/solution.md](spoilers/solution.md). Quick
-copy-paste recipes for the GDB bypass and the binary patch are in
+The walkthrough is in [spoilers/solution.md](spoilers/solution.md) and the
+source code is in [spoilers/crackme4.c](spoilers/crackme4.c). Quick copy-paste
+recipes for the GDB bypass and the binary patch are in
 [spoilers/bypass.md](spoilers/bypass.md). Do not open them until you have
 tried the level yourself.

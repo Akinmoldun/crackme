@@ -25,13 +25,6 @@ Find the password that makes the program print `Access granted.`.
 
 ## Spoiler
 
-The full walkthrough is in [spoilers/solution.md](spoilers/solution.md).
-Do not open it until you have tried the level yourself.
-
-Spoiler alert (hover or select to read the answer):
-<details>
-<summary>Answer</summary>
-
-`blueberry-pancakes-42`
-
-</details>
+The full walkthrough is in [spoilers/solution.md](spoilers/solution.md), and
+the source code is in [spoilers/crackme1.c](spoilers/crackme1.c). Do not open
+them until you have tried the level yourself.

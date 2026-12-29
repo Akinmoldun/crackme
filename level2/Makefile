@@ -5,7 +5,7 @@ LDFLAGS ?= -no-pie
 all: crackme2
 	strip --strip-all crackme2
 
-crackme2: crackme2.c
+crackme2: spoilers/crackme2.c
 	$(CC) $(CFLAGS) -o $@ $< $(LDFLAGS)
 
 strip: all
